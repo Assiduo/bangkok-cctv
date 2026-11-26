@@ -20,3 +20,6 @@ weights/
 outputs/train/
 data/labeling/images/
 data/labeling/dataset/
+
+# build metadata from pip install -e .
+*.egg-info/
